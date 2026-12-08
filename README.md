@@ -6,6 +6,9 @@
 
 Entry for the make.fun bounty `u-pucuys-the-one-sentence-office-joke-off-58c79c87`. `main.py` (Python 3) writes the one-sentence office joke to `/output/entry.txt`.
 
+Exactly one sentence, under 200 characters, about the printer everyone knows.
+The punchline lands on the deadline, where office patience always ends.
+
 ## License
 
 MIT — see `LICENSE`.
